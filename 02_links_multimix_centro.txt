@@ -300,6 +300,8 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sobrecoxa-de-fra
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/tilapia-croc-frescatto-turma-da-monica-300g-166230
 
 # SESSAO: Alimentacao Saudavel 664
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-max-200ml-maca-124205
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-tradicional-com-suco-1lt-maca-131388
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/almondega-vegetal-fazenda-futuro-275g-124211
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/barra-bold-com-14g-de-proteina-40g-bombom-crocante-135794
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/barra-bold-com-14g-de-proteina-40g-doce-de-leite-135796
@@ -838,6 +840,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-arge
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-argentino-estancia-mendoza-b.enologo-750ml-cabernet-malbec-129403
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-argentino-estancia-mendoza-b.enologo-750ml-merlot-malbec-129404
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-argentino-estancia-mendoza-benologo-750ml-bonarda-malbec-129402
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-argentino-estancia-mendoza-benologo-750ml-syrah-cabernet-129405
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-argentino-estancia-mendoza-varietal-750ml-bonarda-129408
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-argentino-familia-gascon-750ml-tempranilo-inativo-129414
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-argentino-ffalasco-hermandad-winemak-750ml-bonarda-133871
@@ -875,7 +878,6 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-bras
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-marcus-james-reservado-750ml-cabernet-sauvignon-129491
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-mioranza-reserva-da-familia-1lt-seco-135434
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-mioranza-reserva-da-familia-1lt-suave-135435
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-pizzato-fausto-750ml-merlot-131265
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-salton-talento-750ml-cabernet-sauvignonmerlot-e-tannat-129508
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-chileno-annie-gran-reserva-750ml-carmenere-18-meses-carvalho-129518
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-chileno-annie-gran-reserva-750ml-syrah-12-meses-carvalho-129519
@@ -1051,12 +1053,10 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/agua-tonica-schw
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-calcio-zero-original-1lt-131384
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-max-200ml-abacaxi-124204
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-max-200ml-laranja-130728
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-max-200ml-maca-124205
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-max-200ml-morango-130204
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-max-200ml-pessego-124206
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-max-200ml-uva-131385
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-tradicional-com-suco-1lt-laranja-131387
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-tradicional-com-suco-1lt-maca-131388
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-tradicional-com-suco-1lt-morango-134988
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-tradicional-com-suco-1lt-pessego-131389
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/alimento-a-base-de-soja-ades-tradicional-com-suco-1lt-uva-131390
@@ -1153,7 +1153,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/limonada-del-val
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/limonada-del-valle-lata-290ml-pink-134995
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/limonada-del-valle-lata-290ml-tropical-134996
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pack-refrigerante-coca-+-fanta-guarana-pet-2lt-127752
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pack-refrigerante-coca-zero-+-sprite-zero-2lt-166064
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pack-refrigerante-coca-zero-sprite-zero-2lt-166064
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refresco-em-po-clight-zero-8g-abacaxi-128330
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refresco-em-po-clight-zero-8g-laranja-128331
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refresco-em-po-clight-zero-8g-limonada-128332
@@ -1217,12 +1217,11 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-fys
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-guarana-antarctica-lata-tradicional-350ml-128394
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-guarana-antarctica-lata-zero-350ml-128395
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-guarana-antarctica-pet-tradicional-1500ml-128396
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-guarana-antarctica-pet-zero-1500ml-128400
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-guarana-antarctica-tradiccaculinha-200ml-128402
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-guarana-kuat-2lt-tradicional-128404
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-guarana-kuat-tradicional-lata-350ml-128406
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-h2oh!-1500ml-limao-130651
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-h2oh!-500ml-limao-128408
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-h2oh-1500ml-limao-130651
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-h2oh-1500ml-limoneto-128407
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-mineirinho-pet-tradicional-2lt-128411
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-mineirinho-pet-zero-2lt-132671
@@ -1246,7 +1245,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-spr
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-sprite-pet-zero-acucar-2lt-128442
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-sprite-tradicional-pet-200ml-135753
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-sukita-limao-pet-tradicional-2lt-135309
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-branco-garibaldi-integral-natural-grf.-1500ml-128946
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-branco-garibaldi-integral-natural-grf-1500ml-128946
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-tinto-campo-largo-pet-1350ml-133563
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-tinto-casa-madeira-tradic.-integral-1lt-128951
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-tinto-garibaldi-da-casa-organico-1lt-integral-e-natural-130929
@@ -1289,6 +1288,9 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-100
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-100-1lt-uva-e-pera-129006
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-100-laranja-1lt-130341
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-100-manga-1lt-129003
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-kids-nectar-base-pera-200ml-manga-129009
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-kids-nectar-base-pera-200ml-pessego-129010
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-kids-nectar-base-pera-200ml-uva-130685
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-tradicional-(nectar)-1lt-goiaba-e-maca-129013
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-tradicional-(nectar)-1lt-laranja-e-maca-129014
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-tial-tp-tradicional-(nectar)-1lt-pessego-e-maca-130345
@@ -1533,6 +1535,10 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/waffle-forno-de-
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/waffle-forno-de-minas-c-8un-floresta-negra-280g-stranger-things-134952
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/waffle-forno-de-minas-c-8un-integral-light-280g-130957
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/yakisoba-sadia-todo-sabor-600g-130723
+
+# SESSAO: Destaque
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/espumante-brasileiro-chandon-brut-branco-750ml-126228
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/espumante-brasileiro-chandon-brut-rose-750ml-126227
 
 # SESSAO: Frios E Laticinios 636
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/achocolatado-nescau-prontinho-nestle-tradicional-180ml-124051
@@ -1993,18 +1999,18 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/lenco-de-papel-k
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/lencos-umedecidos-huggies-refil-48un-max-clean-127033
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/lencos-umedecidos-huggies-tripla-protecao-88un-127034
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/lencos-umedecidos-looney-tunes-48un-127035
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.dupla-carinho-premium-lv12-pg11-20m-127932
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.dupla-cotton-c4-und-x-30m-127935
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.dupla-deluxe-leve-12-pg-11-und-x-20m-134758
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.dupla-mimmo-c8-und-x-30m-166169
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.dupla-neve-leve-16-pg-15-und-x-30m-neutro-compacto-127940
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.dupla-sublime-leve-12-pague-11-x-30m-127941
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.tripla-neve-c4-und-x-20m-127942
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.tripla-neve-leve-12-pg.-11-und-x-20m-supreme-127943
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.tripla-neve-leve-16-pg-15-und-x-20m-127944
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-fdupla-carinho-premium-lv12-pg11-20m-127932
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-fdupla-cotton-leve-12-pague-11-x-30m-127936
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-fdupla-mimmo-c8-und-x-30m-166169
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-fdupla-neve-c12-und-x-20m-127938
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-fdupla-neve-c4-und-x-30m-neutro-133583
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-ftripla-neve-leve-16-pg-15-und-x-20m-127944
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/polvilho-antisseptico-granado-tradicional-100g-128112
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/protetor-diario-carefree-15un-todo-dia-sem-perfume-128137
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/protetor-diario-intimus-antibac-leve-+-pague-c-40un-128138
@@ -2159,7 +2165,6 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/avela-sem-casca-
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/banana-d-agua-kg-124517
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/banana-prata-kg-124518
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/batata-asterix-kg-124546
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/batata-baroa-kg-124548
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/batata-doce-branca-kg-124564
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/batata-doce-kg-124565
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/batata-tipo-inglesa-escovada-kg-124614
@@ -2172,7 +2177,6 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/brocolis-c-couve
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/brocolis-tipo-americano-125026
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/brocolis-tipo-americano-bandeja-131578
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/broto-misto-manga-larga-150g-alfafa-e-trevo-125028
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/caju-bandeja-350g-125111
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/castanha-de-caju-torrada-e-salgada-quebrada-kg-125261
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/castanha-de-caju-torrada-e-salgada-slw1-kg-125262
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/castanha-do-para-sem-casca-media-inteira-kg-125263
@@ -2598,7 +2602,6 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/adocante-em-po-x
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/adocante-liquido-linea-xilitol-e-sucralose-60ml-124079
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/adocante-liquido-svili-stevia-ex-90ml-124080
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/adocante-liquido-svili-sucralose-com-stevia-90ml-124081
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/adocante-liquido-uniao-com-sucralose-65ml-124082
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/adocante-liquido-zero-cal-gotas-100ml-sacarina-+-ciclamato-124083
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/adocante-liquido-zero-cal-gotas-200ml-sacarina-+-ciclamato-124084
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/amendoim-elma-chips-japones-145g-124268
@@ -2868,8 +2871,9 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/cheetos-elma-chi
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-amandita-200g-125485
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-em-po-apti-soluvel-caixa-200g-125489
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-em-po-apti-soluvel-premium-200g-50percent-de-cacau-125490
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-em-po-nestle-200g-50percent-cacau-125491
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-em-po-nestle-200g-50-cacau-125491
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-ferrero-rocher-tablete-90g-ao-leite-125492
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-hershey-s-77g-cookies-n-creme-125502
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-tablete-lacta-145g-ao-leite-125592
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-tablete-lacta-145g-laka-125595
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/chocolate-tablete-lacta-145g-shot-125596
@@ -2915,13 +2919,13 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/atum-gomes-da-co
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-de-dende-tempemar-200ml-124399
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-espanhol-extra-virgem-borges-garrafa-500ml-acidez-05-124401
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-garrafa-250ml-acidez-05-124408
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-garrafa-500ml-acidez-05percent-124409
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-garrafa-500ml-acidez-05-124409
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-organico-500ml-acidez-05percent-124410
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-spray-200ml-124412
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-gallo-garrafa-250ml-acidez-05percent-124415
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-gallo-garrafa-500ml-acidez-05-124416
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-gallo-dia-a-dia-garrafa-400ml-124423
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-gallo-tipo-unico-garrafa-500ml-acidez-1percent-124424
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-gallo-tipo-unico-garrafa-500ml-acidez-1-124424
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-gallo-tipo-unico-lata-200ml-acidez-1percent-124425
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeitona-preta-la-violetera-c-caroco-doy-pack-100g-124428
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeitona-preta-la-violetera-c-caroco-vidro-200g-124429
@@ -3124,7 +3128,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-soja-sa
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-soja-sakura-molheira-premium-150ml-shoyu-127592
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-soja-sakura-steak-tonkatsu-frasco-180ml-127594
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-soja-sakura-tare-180ml-127595
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-soja-sakura-tradicional-150ml-shoyu-127597
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-soja-sakura-tradicional-pet-150ml-shoyu-127597
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-soja-sakura-tradicional-pet-500ml-shoyu-127598
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-tomate-barilla-basilico-400g-127600
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/molho-de-tomate-heinz-sache-saborizado-240g-azeitona-127610
@@ -3148,7 +3152,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-frances
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-francesa-maille-dijon-original-215g-127656
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-heinz-amarela-com-mel-pet-220g-127659
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-heinz-amarela-pet-255g-127660
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-hellmanns-squeeze-170g-127661
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-hellmann-s-squeeze-170g-127661
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-hemmer-amarela-tradicional-200g-127662
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-hemmer-escura-tipo-dijon-200g-127663
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/mostarda-moida-tempemar-31g-127665
@@ -3378,7 +3382,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/amaciante-comfor
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/amaciante-comfort-concentrado-500ml-puro-cuidado-branco-124226
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/amendoim-elma-chips-japones-145g-124268
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/arroz-branco-granfino-1kg-124320
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-garrafa-500ml-acidez-05percent-124409
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-garrafa-500ml-acidez-05-124409
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/bacon-sadia-manta-kg-124466
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/batata-congelada-uai-2kg-124563
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/batata-lays-elma-chips-183g-135278
@@ -3474,6 +3478,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/hamburguer-sadia
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/inseticida-sbp-aerosol-lv-pg-multi-inseticida-450ml-126751
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/iogurte-vigor-grego-90g-tradicional-130549
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/isotonico-jungle-garrafa-500ml-maracuja-134691
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/kit-azulim-banheiro-2-tira-limo-+-1-multiusos-135444
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/lagarto-redondo-pecapedaco-kg-132112
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/leite-de-coco-menina-vidro-200ml-126964
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/lentilha-granfino-500g-127038
@@ -3501,8 +3506,8 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-de-queijo-ha
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-de-queijo-pif-paf-tradicional-400g-127857
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-de-queijo-tapioca-harus-congelado-300g-tradicional-127858
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-integral-480g-30percent-127897
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-tradicional-ferment.natural-480g-127894
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.dupla-mimmo-c8-und-x-30m-166169
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-tradicional-fermentnatural-480g-127894
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-fdupla-mimmo-c8-und-x-30m-166169
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pate-coisas-da-fazenda-figado-de-frango-130g-pimenta-130190
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pate-coisas-da-fazenda-figado-de-frango-duo-100g-pistacheamendoas-127983
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pate-coisas-da-fazenda-figado-de-pato-tradicional-130g-canard-131046
@@ -3526,7 +3531,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sorvete-bacio-di
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sorvete-bacio-di-latte-pote-490ml-pistache-130928
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sorvete-nestle-tradicional-1500ml-creme-128920
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sorvete-nestle-tradicional-1500ml-napolitano-128922
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-branco-garibaldi-integral-natural-grf.-1500ml-128946
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-branco-garibaldi-integral-natural-grf-1500ml-128946
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-del-valle-mais-100-laranja-tp-1lt-128957
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-natural-one-laranja-integral-ambiente-1300ml-134523
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-natural-one-uva-e-maca-ambiente-1300ml-134525
@@ -3599,7 +3604,6 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-arge
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-don-guerino-terroir-select.-750ml-teroldego-12-meses-carvalho70percentfrances-30percent-american-129483
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-garibaldi-vero-750ml-merlot-134192
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-marcus-james-reservado-750ml-cabernet-sauvignon-129491
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-pizzato-fausto-750ml-merlot-131265
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-chileno-annie-gran-reserva-750ml-carmenere-18-meses-carvalho-129518
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-chileno-annie-gran-reserva-750ml-syrah-12-meses-carvalho-129519
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-chileno-annie-r.especial-cab.sauvignon-750ml-6-meses-carvalho-frances-130440
@@ -3762,7 +3766,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-artesano-pao-na-chapa-500g-127891
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-integral-12-graos-450g-52percent-integral-127896
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-integral-480g-30percent-127897
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-tradicional-ferment.natural-480g-127894
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-tradicional-fermentnatural-480g-127894
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-forma-integral-graos-e-castanhas-450g-100-integral-130179
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-hamburguer-520g-sabor-brioche-127899
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-seven-boys-de-forma-tradicional-450g-127902
@@ -3913,7 +3917,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/arroz-branco-gra
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/ave-chester-perdigao-assa-facil-congelada-temper-faixa-360-kg-129818
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/ave-chester-perdigao-inteira-ao-azeite-com-ervas-congelada-faixa-350-kg-131434
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/ave-chester-perdigao-inteira-temperada-congelada-faixa-350-kg-130206
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-garrafa-500ml-acidez-05percent-124409
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/azeite-portugues-extra-virgem-andorinha-garrafa-500ml-acidez-05-124409
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/bacon-sadia-manta-kg-124466
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/batata-congelada-uai-2kg-124563
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/bebida-lactea-3-coracoes-power-whey-15g-proteinatp-250ml-baunilha-134581
@@ -4032,8 +4036,8 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-de-queijo-fo
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-de-queijo-pif-paf-tradicional-400g-127857
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-de-queijo-tapioca-harus-congelado-300g-tradicional-127858
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-integral-480g-30percent-127897
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-tradicional-ferment.natural-480g-127894
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-f.dupla-mimmo-c8-und-x-30m-166169
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pao-plus-vita-de-forma-tradicional-fermentnatural-480g-127894
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/papel-higienico-fdupla-mimmo-c8-und-x-30m-166169
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pate-coisas-da-fazenda-figado-de-frango-130g-pimenta-130190
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pate-coisas-da-fazenda-figado-de-frango-duo-100g-pistacheamendoas-127983
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/pate-coisas-da-fazenda-figado-de-pato-tradicional-130g-canard-131046
@@ -4051,7 +4055,7 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/queijo-sandwichi
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-coca-cola-pet-tradicional-1500ml-128372
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-coca-cola-pet-zero-1500ml-128368
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-coca-cola-pet-zero-200ml-128370
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-h2oh!-1500ml-limao-130651
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-h2oh-1500ml-limao-130651
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-schweppes-citrus-pet-sem-acucar-1500ml-132682
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-sprite-lemon-fresh-pet-1500ml-128438
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/refrigerante-sprite-lemon-fresh-pet-510ml-128439
@@ -4068,9 +4072,10 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sorvete-bacio-di
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sorvete-bacio-di-latte-pote-490ml-pistache-130928
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sorvete-nestle-tradicional-1500ml-creme-128920
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/sorvete-nestle-tradicional-1500ml-napolitano-128922
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-branco-garibaldi-integral-natural-grf.-1500ml-128946
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-de-uva-branco-garibaldi-integral-natural-grf-1500ml-128946
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-del-valle-mais-100-laranja-tp-1lt-128957
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-natural-one-laranja-integral-ambiente-1300ml-134523
+https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/suco-natural-one-uva-e-maca-ambiente-1300ml-134525
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/tender-sadia-suino-mini-bolinha-sosso-kg-129095
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/toalha-de-papel-fdupla-absoluto-x-60-folhas-x-2un-134536
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/torrada-parmesao-kg-132929
@@ -4137,7 +4142,6 @@ https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-arge
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-don-guerino-terroir-select.-750ml-teroldego-12-meses-carvalho70percentfrances-30percent-american-129483
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-garibaldi-vero-750ml-merlot-134192
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-marcus-james-reservado-750ml-cabernet-sauvignon-129491
-https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-brasileiro-pizzato-fausto-750ml-merlot-131265
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-chileno-annie-gran-reserva-750ml-carmenere-18-meses-carvalho-129518
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-chileno-annie-gran-reserva-750ml-syrah-12-meses-carvalho-129519
 https://www.emporiomultimix.com.br/comestiveis-matriz/produto/m/vinho-tinto-chileno-annie-r.especial-cab.sauvignon-750ml-6-meses-carvalho-frances-130440
